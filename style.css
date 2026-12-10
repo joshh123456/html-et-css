@@ -1,0 +1,199 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* voir tout les box 
+*{
+    outline: 1px solid red;
+}
+*/
+body {
+    background-color: white;
+    font-family: "SF Pro Display", "SF Pro Text", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; /* police style Apple */
+}
+
+a {
+    text-decoration: none;
+    color: #1d1d1f;
+}
+
+h1 {
+    font-size: 70px;
+}
+
+h3 {
+    font-size: 40px;
+}
+
+h4{
+    font-size: 25px;
+}
+
+p {
+    font-size: 20px;
+}
+
+/* NAV*/
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    box-shadow: 2px 4px 16px #00000029;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 28px;
+}
+
+
+/*  ACCUEIL  */
+
+.acceuil {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f5f5f7;
+    margin-top: 10px;
+}
+
+.p_acceuil{
+    font-size: 15px;
+}
+
+.presentation {
+    display: flex;
+    flex-direction: column;
+    box-shadow: 2px 4px 16px #00000029;
+    background-color: #fff;
+    padding: 40px 100px 40px 100px;
+    border-radius: 28px;
+}
+
+/* conteneurs des boutons accueil + projets : bouton à droite */
+.presentation-bouton,
+.projet-bouton {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: auto;       /* pousse le bouton tou en bas de la carte */
+    padding-top: 20px;
+}
+
+/* boutons bleus accueil + projets */
+.presentation a{
+    background-color: white;
+    color: rgb(0, 113, 227);
+    padding: 10px;
+    border-color: rgb(0, 113, 227);
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 980px;
+}
+
+.presentation a:hover{    /* le bouton inverse les couleur qund le cursuer passe dessus*/
+    background-color: rgb(0, 113, 227);
+    color: white;
+}
+
+
+
+/*  PROJETS*/
+
+
+
+.projet-bouton a {
+    background-color: rgb(0, 113, 227);
+    color: white;
+    padding: 10px;
+    border-radius: 980px;
+}
+
+.projet-bouton a:hover{    /* le bouton inverse les couleur qund le cursuer passe dessus*/
+    background-color: white;
+    color: rgb(0, 113, 227);
+    border-color: rgb(0, 113, 227);
+    border-style: solid;
+    border-width: 1px;
+}
+
+
+.projet h1,
+.experience h1 {
+    text-align: left;
+    padding-left: 50px;
+}
+
+.projets {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 50px;
+    color: #1d1d1f;
+}
+
+.python,
+.frontend,
+.c {
+    display: flex;              
+    flex-direction: column;
+    background-color: #f5f5f7;
+    padding: 30px;
+    border-radius: 28px;
+    min-width: 0;
+    white-space: pre-line;
+}
+
+/* EXPERIENCE */
+
+.experience {
+    background-color: #f5f5f7;
+    margin: 10px 0;
+    padding: 10px;
+}
+
+.experiences {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 20px;
+}
+
+.formation,
+.competences {
+    box-shadow: 2px 4px 16px #00000029;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 28px;
+    min-width: 0;
+}
+
+.formation h5,
+.competences h5 {
+    font-size: 24px;
+    line-height: 1.1666666667;
+    font-weight: 600;
+    letter-spacing: .009em;
+}
+
+/* FOOTER */
+
+footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: 2px 4px 16px #00000029;
+    background-color: #fff;
+    height: 100px;
+    padding: 10px;
+    border-radius: 28px;
+    color: #1d1d1f;
+}
+
+footer a {
+    padding-left: 10px;
+}
